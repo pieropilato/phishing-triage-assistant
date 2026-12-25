@@ -66,7 +66,7 @@ flowchart LR
 - Input validated with zod; request size capped; per-IP rate limit.
 - Prompt-injection defences: data delimiting, system-prompt rule, injection detector, guardrail.
 - Email content is rendered as text only (React escaping) and never logged.
-- Security headers: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`.
+- Security headers: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `Content-Security-Policy` (same-origin only), `Cross-Origin-Opener-Policy`, `Cross-Origin-Resource-Policy`.
 
 ## Monitoring
 
